@@ -24,7 +24,6 @@
 .vs/
 
 # Visual Studio Code cache/config directory
-.vscode/
 
 # PyCharm cache/config directory
 .idea/
@@ -42,3 +41,5 @@ dist
 *.egg-info/
 *.so
 __pycache__
+config.bat
+node_modules
